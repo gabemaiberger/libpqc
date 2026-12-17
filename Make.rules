@@ -1,5 +1,5 @@
 #libpqc Make.rules
-#Copyright (C) 2017-2022 Gabriel Nathan Maiberger
+#Copyright (C) 2017-2026 Gabriel Nathan Maiberger
 
 #This program is free software: you can redistribute it and/or modify
 #it under the terms of the GNU Lesser General Public License as published by
@@ -32,7 +32,7 @@ LL=ld
 LDFLAGS=-shared -fPIC
 endif
 
-INCDIRS=-Iinclude/ -I/usr/lib/jvm/java-8-openjdk-amd64/include/ -I/usr/lib/jvm/java-8-openjdk-amd64/include/linux
+INCDIRS=-Iinclude/ -I/usr/lib/jvm/java-21-openjdk-amd64/include/ -I/usr/lib/jvm/java-21-openjdk-amd64/include/linux
 
 %-shared.o: %.c
 	$(CC) -c -fPIC -Wall $(INCDIRS) -o $@ $^

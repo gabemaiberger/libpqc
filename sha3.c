@@ -1,6 +1,6 @@
 /*
 SHA3 Hash Algorithm
-Copyright (C) 2017-2022 Gabriel Nathan Maiberger
+Copyright (C) 2017-2026 Gabriel Nathan Maiberger
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Lesser General Public License as published by
@@ -174,7 +174,7 @@ unsigned char *sha3_permute_block(unsigned char *data){
 		}
 
 		unsigned char temp[8];
-		strncpy(temp, &RC[r], 8);
+		strncpy(temp, (unsigned char *)&RC[r], 8);
 
 		for(k=0; k<8; k++){
 			state[0][0][k]^=temp[k];
